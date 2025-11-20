@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="143.224" tests="5" skipped="0" failures="0" errors="0" timestamp="2025-11-20T05:18:47.950781600Z">
+<testcase classname="OrangeHRM Login and Admin Search" name="Successful login with valid credentials" time="74.905">
+<system-out><![CDATA[
+Given the user is on the OrangeHRM login page...............................passed
+When the user enters valid username and password............................passed
+And clicks the login button.................................................passed
+Then the user should be redirected to the dashboard.........................passed
+]]></system-out>
+</testcase>
+<testcase classname="OrangeHRM Login and Admin Search" name="Login with empty username" time="11.481">
+<system-out><![CDATA[
+Given the user is on the OrangeHRM login page...............................passed
+When the user leaves the username field empty and enters a valid password...passed
+And clicks the login button.................................................passed
+Then a username required message should be displayed........................passed
+]]></system-out>
+</testcase>
+<testcase classname="OrangeHRM Login and Admin Search" name="Login with empty password" time="12.447">
+<system-out><![CDATA[
+Given the user is on the OrangeHRM login page...............................passed
+When the user enters a valid username and leaves the password field empty...passed
+And clicks the login button.................................................passed
+Then a password required message should be displayed........................passed
+]]></system-out>
+</testcase>
+<testcase classname="OrangeHRM Login and Admin Search" name="Admin search for all Excel rows after login" time="16.435">
+<system-out><![CDATA[
+Given the user is on the OrangeHRM login page...............................passed
+When the user enters valid username and password............................passed
+And clicks the login button.................................................passed
+And navigates to the Admin tab..............................................passed
+Then the user performs admin search for all Excel rows......................passed
+]]></system-out>
+</testcase>
+<testcase classname="OrangeHRM Login and Admin Search" name="Add and search employee in PIM" time="27.61">
+<system-out><![CDATA[
+Given the user is on the OrangeHRM login page...............................passed
+When the user enters valid username and password............................passed
+And clicks the login button.................................................passed
+And navigates to the PIM tab................................................passed
+And clicks the Add button...................................................passed
+And enters valid employee details and saves the record......................passed
+Then the user should be able to search and find the employee in the records.passed
+]]></system-out>
+</testcase>
+</testsuite>
